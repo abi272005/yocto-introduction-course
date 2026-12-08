@@ -4,7 +4,7 @@
 - Build command:
     export CROSS_COMPILE=aarch64-linux-gnu-
     make clean && make
-- Runtime loader choice ($ORIGIN): Built hello with -Wl,-rpath,'$$ORIGIN' in the Makefile so RUNPATH records $ORIGIN. When hello and libmessage.so are in the same directory on the target system, the dynamic loader resolves libmessage.so relative to hello's directory without a hardcoded host path or manual LD_LIBRARY_PATH.
+- Runtime loader choice ($ORIGIN): Built hello  with  -Wl,-rpath,'$$ORIGIN' in the Makefile so RUNPATH records $ORIGIN. When hello and libmessage.so are in the same directory on the target system, the dynamic loader resolves libmessage.so relative to hello's directory without a hardcoded host path or manual LD_LIBRARY_PATH.
 - Issues solved:
   - Replaced invalid preprocessor macro message.h in message.h with MESSAGE_H and added #endif.
   - Fixed main.c to call outer_msg() directly instead of passing its void return value to printf.
