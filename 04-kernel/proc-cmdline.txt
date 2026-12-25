@@ -1,0 +1,1 @@
+earlycon=pl011,mmio32,0xfe201000 console=ttyAMA0,115200 root=/dev/mmcblk0p2 rootwait rw init=/bin/sh
